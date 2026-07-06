@@ -1,0 +1,1 @@
+Word count for 'sample.txt': 30
